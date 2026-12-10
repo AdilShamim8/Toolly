@@ -1,6 +1,29 @@
 // Toolly - shared AI tools dataset
 // Used by tools.html (scripts.js) and index.html (landing.js)
 window.TOOLLY_TOOLS = [{
+    "name": "Huru",
+    "description": "Free AI mock-interview platform: unlimited question-by-question practice, live AI interviewer sessions, scored feedback reports, 50,000+ question bank, resume builder, and a Chrome extension. Optional one-time supporter tiers $15/$25 (verified Dec 2026).",
+    "categories": [
+        "interview-prep",
+        "education"
+    ],
+    "logo": "https://huru.ai/favicon.ico",
+    "url": "https://huru.ai",
+    "badges": [
+        "free",
+        "new"
+    ],
+    "tags": [
+        "mock interview",
+        "AI interviewer",
+        "interview preparation",
+        "feedback",
+        "resume",
+        "career",
+        "free"
+    ]
+},
+{
     "name": "Big Interview",
     "description": "Structured interview training: video lessons, practice sets with record-and-review drills, and AI feedback. Job-seeker tiers BootCamp $39/mo, Accelerator $99/3-months, Pro $299 lifetime with 30-day refund (verified Dec 2026).",
     "categories": [
