@@ -1,6 +1,29 @@
 // Toolly - shared AI tools dataset
 // Used by tools.html (scripts.js) and index.html (landing.js)
 window.TOOLLY_TOOLS = [{
+    "name": "Big Interview",
+    "description": "Structured interview training: video lessons, practice sets with record-and-review drills, and AI feedback. Job-seeker tiers BootCamp $39/mo, Accelerator $99/3-months, Pro $299 lifetime with 30-day refund (verified Dec 2026).",
+    "categories": [
+        "interview-prep",
+        "education"
+    ],
+    "logo": "https://www.biginterview.com/favicon.ico",
+    "url": "https://www.biginterview.com",
+    "badges": [
+        "freemium",
+        "trial"
+    ],
+    "tags": [
+        "interview preparation",
+        "behavioral interview",
+        "STAR method",
+        "career",
+        "video lessons",
+        "practice",
+        "job search"
+    ]
+},
+{
     "name": "Yoodli",
     "description": "AI speech and communication coach: roleplay practice with automated feedback on filler words, pacing, and eye contact. Free Starter (5 lifetime sessions), Pro $8/mo annual, Advanced $20/mo annual (verified Dec 2026).",
     "categories": [
