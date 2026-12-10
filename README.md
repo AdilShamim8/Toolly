@@ -10,7 +10,7 @@
   *"The tools you need to build the future, all in one place."*
 </div>
 
-**Toolly** is a free, curated AI tools directory. It helps you discover, compare, and shortlist 570+ AI tools across 15 categories — chatbots, coding assistants, image and video generators, audio, productivity, research, and more — in one clean, fast, privacy-friendly page with no signup.
+**Toolly** is a free, curated AI tools directory. It helps you discover, compare, and shortlist 570+ AI tools across 15 categories — chatbots, coding assistants, image and video generators, audio, productivity, research, interview prep, and more — in one clean, fast, privacy-friendly page with no signup.
 
 Live site: <https://adilshamim8.github.io/Toolly/>
 
@@ -30,8 +30,9 @@ Live site: <https://adilshamim8.github.io/Toolly/>
 4. **Discovery strip**: Trending, Hot Today (rotates daily), and Newly Added lists in ranked chip form.
 5. **Sponsored placements**: transparent pay-more-rank-higher advertising — top 3 sponsors appear above the directory with rank badges and tier labels (Platinum/Gold/Silver/Bronze). Managed in `sponsors.js`; see the "Advertise on Toolly" section on the site.
 6. **Pricing filter**: Free / Freemium / Paid / Open Source, combinable with search, categories, and sort.
-7. **My Tools**: save personal shortcuts in localStorage, with drag-to-reorder, logo auto-fetch, and duplicate-URL warnings.
-8. **Dark mode, responsive layout, and accessibility**: keyboard reachable controls, ARIA state on filters and dialogs, visible focus rings, reduced-motion support.
+7. **Interview Prep category**: mock-interview platforms and AI interview copilots — Final Round AI, Interviewing.io, Yoodli, Big Interview, Huru, and Pramp — with a matching "Prepare for an interview" goal in the task finder.
+8. **My Tools**: save personal shortcuts in localStorage, with drag-to-reorder, logo auto-fetch, and duplicate-URL warnings.
+9. **Dark mode, responsive layout, and accessibility**: keyboard reachable controls, ARIA state on filters and dialogs, visible focus rings, reduced-motion support.
 
 ## Repository Layout
 
