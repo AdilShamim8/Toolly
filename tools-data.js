@@ -1,6 +1,28 @@
 // Toolly - shared AI tools dataset
 // Used by tools.html (scripts.js) and index.html (landing.js)
 window.TOOLLY_TOOLS = [{
+    "name": "Pramp",
+    "description": "Free peer-to-peer mock interviews: matched practice partners for coding, system design, data science, and behavioral rounds, plus an interview question pool. Free, with interviews exchanged — you give one, you get one.",
+    "categories": [
+        "interview-prep",
+        "coding"
+    ],
+    "logo": "https://www.pramp.com/favicon.ico",
+    "url": "https://www.pramp.com",
+    "badges": [
+        "free"
+    ],
+    "tags": [
+        "mock interview",
+        "peer practice",
+        "coding interview",
+        "system design",
+        "data science",
+        "free",
+        "career"
+    ]
+},
+{
     "name": "Huru",
     "description": "Free AI mock-interview platform: unlimited question-by-question practice, live AI interviewer sessions, scored feedback reports, 50,000+ question bank, resume builder, and a Chrome extension. Optional one-time supporter tiers $15/$25 (verified Dec 2026).",
     "categories": [
