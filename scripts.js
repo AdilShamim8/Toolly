@@ -1,4 +1,4 @@
-// AI Tools Data (Total: 561 verified tools)
+// AI Tools Data (Total: 568 verified tools)
 const aiTools = window.TOOLLY_TOOLS || [];
 
 // Non-critical diagnostics are gated behind a local debug flag.

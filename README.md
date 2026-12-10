@@ -10,7 +10,7 @@
   *"The tools you need to build the future, all in one place."*
 </div>
 
-**Toolly** is a free, curated AI tools directory. It helps you discover, compare, and shortlist 560+ AI tools across 15 categories — chatbots, coding assistants, image and video generators, audio, productivity, research, and more — in one clean, fast, privacy-friendly page with no signup.
+**Toolly** is a free, curated AI tools directory. It helps you discover, compare, and shortlist 570+ AI tools across 15 categories — chatbots, coding assistants, image and video generators, audio, productivity, research, and more — in one clean, fast, privacy-friendly page with no signup.
 
 Live site: <https://adilshamim8.github.io/Toolly/>
 
@@ -24,7 +24,7 @@ Live site: <https://adilshamim8.github.io/Toolly/>
 
 ## Core Features
 
-1. **560+ curated AI tools** across 15 categories, each with logo, description, pricing badge, and tags.
+1. **570+ curated AI tools** across 15 categories, each with logo, description, pricing badge, and tags.
 2. **Instant search with autocomplete**: ranked suggestions with logos and pricing as you type, full keyboard navigation (Arrow keys + Enter).
 3. **Tool detail pages** (modal): full description, categories, tags, Visit Site CTA, and a *Similar Tools* recommendation row computed from shared categories and tags.
 4. **Discovery strip**: Trending, Hot Today (rotates daily), and Newly Added lists in ranked chip form.
@@ -42,7 +42,7 @@ about.html        About page
 learn-ai.html     Learn AI: step-by-step beginner roadmap (4 stages, 10 lessons)
 privacy.html      Privacy policy
 terms.html        Terms of service
-tools-data.js     Shared tool dataset (window.TOOLLY_TOOLS, 561 entries)
+tools-data.js     Shared tool dataset (window.TOOLLY_TOOLS, 568 entries)
 scripts.js        Directory rendering and filters
 landing.js        Landing page logic (search, task finder, category grid, legacy redirect)
 sponsors.js       Sponsored placements (pay more, rank higher)
