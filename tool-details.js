@@ -52,7 +52,7 @@
         const labels = {
             'nlp': 'Chatbot', 'productivity': 'Productivity', 'education': 'Education',
             'automation': 'Automation', 'coding': 'Coding', 'business': 'Business',
-            'research': 'Research', 'design': 'Design', 'vision': 'Image', 'video': 'Video',
+            'research': 'Research', 'interview-prep': 'Interview Prep', 'design': 'Design', 'vision': 'Image', 'video': 'Video',
             'audio': 'Audio', 'marketing': 'Marketing', 'data-science': 'Data Science',
             'life-assistant': 'Life Assistant', 'writing': 'Writing'
         };

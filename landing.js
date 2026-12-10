@@ -127,6 +127,7 @@
         { id: 'automation', label: 'Automation', icon: 'fa-gears' },
         { id: 'coding', label: 'Developer Tools', icon: 'fa-code' },
         { id: 'research', label: 'Research', icon: 'fa-magnifying-glass' },
+        { id: 'interview-prep', label: 'Interview Prep', icon: 'fa-user-tie' },
         { id: 'data-science', label: 'Data Science', icon: 'fa-chart-line' },
         { id: 'audio', label: 'Audio Generator', icon: 'fa-headphones' },
         { id: 'video', label: 'Video Generator', icon: 'fa-film' },

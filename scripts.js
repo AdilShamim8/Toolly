@@ -1622,6 +1622,7 @@ function categoryLabel(cat) {
         case 'automation': return 'Automation & Workflows';
         case 'productivity': return 'Productivity';
         case 'research': return 'Research';
+        case 'interview-prep': return 'Interview Prep';
         case 'life-assistant': return 'Life Assistant';
         case 'marketing': return 'Marketing';
         case 'business': return 'Business';
