@@ -1,6 +1,28 @@
 // Toolly - shared AI tools dataset
 // Used by tools.html (scripts.js) and index.html (landing.js)
 window.TOOLLY_TOOLS = [{
+    "name": "Yoodli",
+    "description": "AI speech and communication coach: roleplay practice with automated feedback on filler words, pacing, and eye contact. Free Starter (5 lifetime sessions), Pro $8/mo annual, Advanced $20/mo annual (verified Dec 2026).",
+    "categories": [
+        "interview-prep",
+        "productivity"
+    ],
+    "logo": "https://yoodli.ai/favicon.ico",
+    "url": "https://yoodli.ai",
+    "badges": [
+        "freemium"
+    ],
+    "tags": [
+        "speech coaching",
+        "public speaking",
+        "interview practice",
+        "communication",
+        "feedback",
+        "roleplay",
+        "presentation"
+    ]
+},
+{
     "name": "Interviewing.io",
     "description": "Anonymous mock interviews with senior engineers from FAANG-tier companies, an AI interviewer for realistic technical and system-design practice, and a free replay-and-question library. Premium sessions from $179 with a refund guarantee.",
     "categories": [
