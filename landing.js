@@ -313,6 +313,16 @@
             firstStep: 'Ask an image generator for three very different logo ideas for your project — same brief, three styles — and notice which words changed the result.',
             learnLink: 'learn-ai.html#lesson-create',
             learnLabel: 'Lesson: your first image prompt'
+        },
+        interview: {
+            keywords: ['interview', 'mock interview', 'interview preparation', 'resume', 'job', 'career', 'STAR', 'behavioral', 'recruiter', 'salary', 'offer', 'feedback', 'speech', 'public speaking'],
+            categories: ['interview-prep', 'education'],
+            searchQuery: 'interview',
+            heading: 'Prepare for an interview',
+            skills: ['Structuring answers with STAR', 'Practising out loud, not in your head', 'Getting feedback before the real thing'],
+            firstStep: 'Pick your next real interview question, answer it out loud for two minutes with a timer, then ask a chatbot to score the answer against the STAR structure and name one thing to cut.',
+            learnLink: 'tools.html?cat=interview-prep',
+            learnLabel: 'Browse the Interview Prep category'
         }
     };
 
