@@ -1,6 +1,29 @@
 // Toolly - shared AI tools dataset
 // Used by tools.html (scripts.js) and index.html (landing.js)
 window.TOOLLY_TOOLS = [{
+    "name": "Sonnet AI",
+    "description": "AI meeting notetaker: auto-joins calls, records, transcribes, and generates structured notes with speaker attribution and action items — useful for capturing interview and research conversations without manual notetaking.",
+    "categories": [
+        "productivity",
+        "business"
+    ],
+    "logo": "https://www.sonnetai.com/favicon.ico",
+    "url": "https://www.sonnetai.com",
+    "badges": [
+        "freemium",
+        "new"
+    ],
+    "tags": [
+        "meeting notes",
+        "transcription",
+        "AI notetaker",
+        "interviews",
+        "research",
+        "productivity",
+        "action items"
+    ]
+},
+{
     "name": "Pramp",
     "description": "Free peer-to-peer mock interviews: matched practice partners for coding, system design, data science, and behavioral rounds, plus an interview question pool. Free, with interviews exchanged — you give one, you get one.",
     "categories": [
