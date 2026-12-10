@@ -1,6 +1,28 @@
 // Toolly - shared AI tools dataset
 // Used by tools.html (scripts.js) and index.html (landing.js)
 window.TOOLLY_TOOLS = [{
+    "name": "Interviewing.io",
+    "description": "Anonymous mock interviews with senior engineers from FAANG-tier companies, an AI interviewer for realistic technical and system-design practice, and a free replay-and-question library. Premium sessions from $179 with a refund guarantee.",
+    "categories": [
+        "interview-prep",
+        "coding"
+    ],
+    "logo": "https://interviewing.io/favicon.png",
+    "url": "https://interviewing.io",
+    "badges": [
+        "freemium"
+    ],
+    "tags": [
+        "mock interview",
+        "technical interview",
+        "coding interview",
+        "system design",
+        "FAANG",
+        "career",
+        "feedback"
+    ]
+},
+{
     "name": "Final Round AI",
     "description": "AI interview copilot suite: real-time Interview CoPilot sessions during live interviews, AI mock interviews across coding and behavioral rounds, resume tailoring, JD analysis, and automatic AI debriefs (data as of late 2026).",
     "categories": [
