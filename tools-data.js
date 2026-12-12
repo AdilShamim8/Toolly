@@ -1,6 +1,15 @@
 // Toolly - shared AI tools dataset
 // Used by tools.html (scripts.js) and index.html (landing.js)
 window.TOOLLY_TOOLS = [{
+    "name": "ChatTable",
+    "description": "Open-source multi-AI group chat roundtable: seat several AI models (cloud or local Ollama) at one table, run moderated discussions, and get minutes and votes. Free, MIT, runs in the browser with your own API keys or self-hosted.",
+    "categories": ["chatbots", "productivity"],
+    "logo": "https://garyxie-ing.github.io/chattable/favicon.ico",
+    "url": "https://github.com/Garyxie-ing/chattable",
+    "badges": ["free", "new"],
+    "tags": ["multi-agent", "group chat", "open source", "ollama", "roundtable", "self-hosted"]
+},
+{
     "name": "Sonnet AI",
     "description": "AI meeting notetaker: auto-joins calls, records, transcribes, and generates structured notes with speaker attribution and action items — useful for capturing interview and research conversations without manual notetaking.",
     "categories": [
