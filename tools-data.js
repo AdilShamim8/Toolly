@@ -1,6 +1,15 @@
 // Toolly - shared AI tools dataset
 // Used by tools.html (scripts.js) and index.html (landing.js)
 window.TOOLLY_TOOLS = [{
+    "name": "HealthVietnam",
+    "description": "Free medical reference platform with 60 browser-private clinical calculators (60/60 via MCP), 52 evidence-based health quizzes across 28 specialties, 134,700+ Vietnam medical & BHYT facilities, 5 SKILL.md clinical/nutrition skills, and a zero-auth Remote MCP server (https://healthvietnam.com/mcp, 12 read-only tools) — Zero-PHI, CC-BY-4.0.",
+    "categories": ["research", "education", "life-assistant"],
+    "logo": "https://healthvietnam.com/favicon.ico",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "badges": ["free", "new"],
+    "tags": ["clinical-tools", "remote-mcp", "agent-skills", "medical-calculators", "zero-phi", "healthcare"]
+},
+{
     "name": "ChatTable",
     "description": "Open-source multi-AI group chat roundtable: seat several AI models (cloud or local Ollama) at one table, run moderated discussions, and get minutes and votes. Free, MIT, runs in the browser with your own API keys or self-hosted.",
     "categories": ["chatbots", "productivity"],
