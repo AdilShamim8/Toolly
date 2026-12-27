@@ -11311,4 +11311,6 @@ window.TOOLLY_TOOLS = [{
         "publishing",
         "citations"
     ]
+},
+{"name":"LobbyClip","description":"Combine two photos of friends, couples or pets into 1-15 second AI duo videos. Paid per clip or prepaid packs; the free photo-layout preview is not AI generation.","categories":["video"],"logo":"https://www.lobbyclip.com/favicon.ico","url":"https://www.lobbyclip.com/","badges":["paid"],"tags":["image to video","two photos","short video"]
 }];
